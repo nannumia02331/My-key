@@ -1,0 +1,2686 @@
+{
+  "schemaVersion": 1,
+  "activeProfileId": "profile-avro",
+  "generatedAt": "2026-12-07T01:03:28.596Z",
+  "profiles": [
+    {
+      "id": "profile-custom-bn",
+      "name": "আমার কাস্টম বাংলা",
+      "mode": "custom_bangla",
+      "theme": {
+        "rowHeightDp": 48,
+        "horizontalGapDp": 5,
+        "verticalGapDp": 6,
+        "keyRadiusDp": 13,
+        "fontSizeSp": 17,
+        "fontFamily": "'Hind Siliguri', sans-serif",
+        "keyBgColor": "#1e293b",
+        "keyTextColor": "#f8fafc",
+        "specialKeyBgColor": "#0f172a",
+        "specialKeyTextColor": "#94a3b8",
+        "doubleTapWindowMs": 340,
+        "soundType": "mechanical",
+        "animation": "pop"
+      },
+      "rows": [
+        {
+          "id": "row-num",
+          "keys": [
+            {
+              "id": "n1",
+              "label": "১",
+              "output": "১",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "doubleTapOutput": "1",
+              "tripleTapOutput": "!",
+              "bgColor": "#172554",
+              "textColor": "#bfdbfe"
+            },
+            {
+              "id": "n2",
+              "label": "২",
+              "output": "২",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "doubleTapOutput": "2",
+              "tripleTapOutput": "@"
+            },
+            {
+              "id": "n3",
+              "label": "৩",
+              "output": "৩",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "doubleTapOutput": "3",
+              "tripleTapOutput": "#"
+            },
+            {
+              "id": "n4",
+              "label": "৪",
+              "output": "৪",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "doubleTapOutput": "4",
+              "tripleTapOutput": "৳"
+            },
+            {
+              "id": "n5",
+              "label": "৫",
+              "output": "৫",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "doubleTapOutput": "5",
+              "tripleTapOutput": "%"
+            },
+            {
+              "id": "n6",
+              "label": "৬",
+              "output": "৬",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "doubleTapOutput": "6",
+              "tripleTapOutput": "^"
+            },
+            {
+              "id": "n7",
+              "label": "৭",
+              "output": "৭",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "doubleTapOutput": "7",
+              "tripleTapOutput": "&"
+            },
+            {
+              "id": "n8",
+              "label": "৮",
+              "output": "৮",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "doubleTapOutput": "8",
+              "tripleTapOutput": "*"
+            },
+            {
+              "id": "n9",
+              "label": "৯",
+              "output": "৯",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "doubleTapOutput": "9",
+              "tripleTapOutput": "("
+            },
+            {
+              "id": "n0",
+              "label": "০",
+              "output": "০",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "doubleTapOutput": "0",
+              "tripleTapOutput": ")"
+            }
+          ]
+        },
+        {
+          "id": "row-1",
+          "keys": [
+            {
+              "id": "r1-1",
+              "label": "া",
+              "output": "া",
+              "type": "char",
+              "widthWeight": 1.4,
+              "heightScale": 0.95,
+              "shiftLabel": "আ",
+              "shiftOutput": "আ",
+              "doubleTapOutput": "আ",
+              "tripleTapOutput": "অ",
+              "bgColor": "#134e4a",
+              "textColor": "#99f6e4"
+            },
+            {
+              "id": "r1-2",
+              "label": "ি",
+              "output": "ি",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "ই",
+              "shiftOutput": "ই",
+              "doubleTapOutput": "ই",
+              "tripleTapOutput": "ঈ",
+              "bgColor": "#134e4a",
+              "textColor": "#99f6e4"
+            },
+            {
+              "id": "r1-3",
+              "label": "ী",
+              "output": "ী",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "ঈ",
+              "shiftOutput": "ঈ",
+              "doubleTapOutput": "ঈ",
+              "tripleTapOutput": "ৃ",
+              "bgColor": "#134e4a",
+              "textColor": "#99f6e4"
+            },
+            {
+              "id": "r1-4",
+              "label": "ু",
+              "output": "ু",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "উ",
+              "shiftOutput": "উ",
+              "doubleTapOutput": "উ",
+              "tripleTapOutput": "ঊ",
+              "bgColor": "#134e4a",
+              "textColor": "#99f6e4"
+            },
+            {
+              "id": "r1-5",
+              "label": "ে",
+              "output": "ে",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "এ",
+              "shiftOutput": "এ",
+              "doubleTapOutput": "এ",
+              "tripleTapOutput": "ঐ",
+              "bgColor": "#134e4a",
+              "textColor": "#99f6e4"
+            },
+            {
+              "id": "r1-6",
+              "label": "ো",
+              "output": "ো",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "ও",
+              "shiftOutput": "ও",
+              "doubleTapOutput": "ও",
+              "tripleTapOutput": "ঔ",
+              "bgColor": "#134e4a",
+              "textColor": "#99f6e4"
+            },
+            {
+              "id": "r1-7",
+              "label": "্",
+              "output": "্",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "ঁ",
+              "shiftOutput": "ঁ",
+              "doubleTapOutput": "ং",
+              "tripleTapOutput": "ঃ",
+              "bgColor": "#3b0764",
+              "textColor": "#e9d5ff"
+            },
+            {
+              "id": "r1-8",
+              "label": "র",
+              "output": "র",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "ড়",
+              "shiftOutput": "ড়",
+              "doubleTapOutput": "ড়",
+              "tripleTapOutput": "ঢ়"
+            },
+            {
+              "id": "r1-9",
+              "label": "ন",
+              "output": "ন",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "ণ",
+              "shiftOutput": "ণ",
+              "doubleTapOutput": "ণ",
+              "tripleTapOutput": "ঞ"
+            },
+            {
+              "id": "r1-10",
+              "label": "ম",
+              "output": "ম",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "ঙ",
+              "shiftOutput": "ঙ",
+              "doubleTapOutput": "ং",
+              "tripleTapOutput": "ঙ"
+            }
+          ]
+        },
+        {
+          "id": "row-3",
+          "keys": [
+            {
+              "id": "r3-shift",
+              "label": "⇧",
+              "output": "",
+              "type": "shift",
+              "widthWeight": 1.35,
+              "heightScale": 1,
+              "bgColor": "#334155",
+              "textColor": "#e2e8f0"
+            },
+            {
+              "id": "r3-1",
+              "label": "য",
+              "output": "য",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "য়",
+              "shiftOutput": "য়",
+              "doubleTapOutput": "য়",
+              "tripleTapOutput": "্য"
+            },
+            {
+              "id": "r3-2",
+              "label": "ল",
+              "output": "ল",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "্ল",
+              "shiftOutput": "্ল",
+              "doubleTapOutput": "ল্ল"
+            },
+            {
+              "id": "r3-3",
+              "label": "শ",
+              "output": "শ",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "ষ",
+              "shiftOutput": "ষ",
+              "doubleTapOutput": "ষ",
+              "tripleTapOutput": "শ্র"
+            },
+            {
+              "id": "r3-4",
+              "label": "স",
+              "output": "স",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "হ",
+              "shiftOutput": "হ",
+              "doubleTapOutput": "হ",
+              "tripleTapOutput": "স্ত"
+            },
+            {
+              "id": "r3-5",
+              "label": "হ",
+              "output": "হ",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "ঃ",
+              "shiftOutput": "ঃ",
+              "doubleTapOutput": "হ্ম"
+            },
+            {
+              "id": "r3-6",
+              "label": "অ",
+              "output": "অ",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "আ",
+              "shiftOutput": "আ",
+              "doubleTapOutput": "আ",
+              "tripleTapOutput": "ঋ"
+            },
+            {
+              "id": "r3-7",
+              "label": "।",
+              "output": "।",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": ",",
+              "shiftOutput": ",",
+              "doubleTapOutput": "॥",
+              "tripleTapOutput": "!"
+            },
+            {
+              "id": "r3-bk",
+              "label": "⌫",
+              "output": "",
+              "type": "backspace",
+              "widthWeight": 1.45,
+              "heightScale": 1,
+              "bgColor": "#7f1d1d",
+              "textColor": "#fecaca"
+            }
+          ]
+        },
+        {
+          "id": "row-4",
+          "keys": [
+            {
+              "id": "r4-sym",
+              "label": "?১২৩",
+              "output": "",
+              "type": "mode_symbols",
+              "widthWeight": 1.3,
+              "heightScale": 1
+            },
+            {
+              "id": "r4-num",
+              "label": "১২৩",
+              "output": "",
+              "type": "mode_numpad",
+              "widthWeight": 1.1,
+              "heightScale": 1
+            },
+            {
+              "id": "r4-comma",
+              "label": ",",
+              "output": ",",
+              "type": "char",
+              "widthWeight": 0.9,
+              "heightScale": 1,
+              "shiftLabel": ";",
+              "shiftOutput": ";",
+              "doubleTapOutput": "—"
+            },
+            {
+              "id": "r4-space",
+              "label": "বর্ণমালা বাংলা",
+              "output": " ",
+              "type": "space",
+              "widthWeight": 4.1,
+              "heightScale": 1
+            },
+            {
+              "id": "r4-voice",
+              "label": "🎙",
+              "output": "",
+              "type": "mode_voice",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "bgColor": "#065f46",
+              "textColor": "#a7f3d0"
+            },
+            {
+              "id": "r4-enter",
+              "label": "↵",
+              "output": "\n",
+              "type": "enter",
+              "widthWeight": 1.5,
+              "heightScale": 1,
+              "bgColor": "#1d4ed8",
+              "textColor": "#ffffff"
+            }
+          ]
+        }
+      ],
+      "avroRules": [
+        {
+          "id": "av-1",
+          "pattern": "o",
+          "bangla": "অ / ো",
+          "description": "অ at word start, ও-কার / silent inside",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-2",
+          "pattern": "a",
+          "bangla": "আ / া",
+          "description": "আ at start or া-কার after consonant",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-3",
+          "pattern": "i",
+          "bangla": "ই / ি",
+          "description": "ই or ি-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-4",
+          "pattern": "I",
+          "bangla": "ঈ / ী",
+          "description": "ঈ or ী-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-5",
+          "pattern": "u",
+          "bangla": "উ / ু",
+          "description": "উ or ু-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-6",
+          "pattern": "U",
+          "bangla": "ঊ / ূ",
+          "description": "ঊ or ূ-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-7",
+          "pattern": "rri",
+          "bangla": "ঋ / ৃ",
+          "description": "ঋ or ৃ-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-8",
+          "pattern": "e",
+          "bangla": "এ / ে",
+          "description": "এ or ে-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-9",
+          "pattern": "OI",
+          "bangla": "ঐ / ৈ",
+          "description": "ঐ or ৈ-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-10",
+          "pattern": "O",
+          "bangla": "ও / ো",
+          "description": "ও or ো-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-11",
+          "pattern": "OU",
+          "bangla": "ঔ / ৌ",
+          "description": "ঔ or ৌ-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-12",
+          "pattern": "k",
+          "bangla": "ক",
+          "description": "ক consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-13",
+          "pattern": "kh",
+          "bangla": "খ",
+          "description": "খ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-14",
+          "pattern": "g",
+          "bangla": "গ",
+          "description": "গ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-15",
+          "pattern": "gh",
+          "bangla": "ঘ",
+          "description": "ঘ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-16",
+          "pattern": "Ng",
+          "bangla": "ঙ",
+          "description": "ঙ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-17",
+          "pattern": "c / ch",
+          "bangla": "চ",
+          "description": "চ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-18",
+          "pattern": "chh",
+          "bangla": "ছ",
+          "description": "ছ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-19",
+          "pattern": "j",
+          "bangla": "জ",
+          "description": "জ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-20",
+          "pattern": "jh",
+          "bangla": "ঝ",
+          "description": "ঝ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-21",
+          "pattern": "NG",
+          "bangla": "ঞ",
+          "description": "ঞ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-22",
+          "pattern": "T",
+          "bangla": "ট",
+          "description": "ট retroflex",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-23",
+          "pattern": "Th",
+          "bangla": "ঠ",
+          "description": "ঠ retroflex",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-24",
+          "pattern": "D",
+          "bangla": "ড",
+          "description": "ড retroflex",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-25",
+          "pattern": "Dh",
+          "bangla": "ঢ",
+          "description": "ঢ retroflex",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-26",
+          "pattern": "N",
+          "bangla": "ণ",
+          "description": "ণ retroflex nasal",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-27",
+          "pattern": "t",
+          "bangla": "ত",
+          "description": "ত dental",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-28",
+          "pattern": "th",
+          "bangla": "থ",
+          "description": "থ dental",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-29",
+          "pattern": "d",
+          "bangla": "দ",
+          "description": "দ dental",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-30",
+          "pattern": "dh",
+          "bangla": "ধ",
+          "description": "ধ dental",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-31",
+          "pattern": "n",
+          "bangla": "ন",
+          "description": "ন dental nasal",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-32",
+          "pattern": "p",
+          "bangla": "প",
+          "description": "প labial",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-33",
+          "pattern": "ph / f",
+          "bangla": "ফ",
+          "description": "ফ labial",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-34",
+          "pattern": "b",
+          "bangla": "ব",
+          "description": "ব labial",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-35",
+          "pattern": "bh / v",
+          "bangla": "ভ",
+          "description": "ভ labial",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-36",
+          "pattern": "m",
+          "bangla": "ম",
+          "description": "ম labial nasal",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-37",
+          "pattern": "z",
+          "bangla": "য",
+          "description": "য consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-38",
+          "pattern": "r",
+          "bangla": "র",
+          "description": "র consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-39",
+          "pattern": "l",
+          "bangla": "ল",
+          "description": "ল consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-40",
+          "pattern": "sh / S",
+          "bangla": "শ",
+          "description": "শ palatal sibilant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-41",
+          "pattern": "Sh",
+          "bangla": "ষ",
+          "description": "ষ retroflex sibilant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-42",
+          "pattern": "s",
+          "bangla": "স",
+          "description": "স dental sibilant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-43",
+          "pattern": "h",
+          "bangla": "হ",
+          "description": "হ glottal",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-44",
+          "pattern": "R",
+          "bangla": "ড়",
+          "description": "ড় flapped",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-45",
+          "pattern": "Rh",
+          "bangla": "ঢ়",
+          "description": "ঢ় flapped aspirated",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-46",
+          "pattern": "y",
+          "bangla": "য়",
+          "description": "য় semivowel",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-47",
+          "pattern": "ng",
+          "bangla": "ং",
+          "description": "ং অনুস্বার",
+          "enabled": true,
+          "category": "conjunct"
+        },
+        {
+          "id": "av-48",
+          "pattern": "^",
+          "bangla": "ঁ",
+          "description": "ঁ চন্দ্রবিন্দু",
+          "enabled": true,
+          "category": "conjunct"
+        },
+        {
+          "id": "av-49",
+          "pattern": ":",
+          "bangla": "ঃ",
+          "description": "ঃ বিসর্গ",
+          "enabled": true,
+          "category": "conjunct"
+        },
+        {
+          "id": "av-50",
+          "pattern": "kSh",
+          "bangla": "ক্ষ",
+          "description": "ক্ষ যুক্তাক্ষর",
+          "enabled": true,
+          "category": "conjunct"
+        },
+        {
+          "id": "av-51",
+          "pattern": "w",
+          "bangla": "ও",
+          "description": "Custom shortcut: w → ও",
+          "enabled": true,
+          "category": "custom"
+        },
+        {
+          "id": "av-52",
+          "pattern": "x",
+          "bangla": "ক্স",
+          "description": "Custom shortcut: x → ক্স",
+          "enabled": true,
+          "category": "custom"
+        }
+      ],
+      "combinationRules": [
+        {
+          "id": "cb-1",
+          "sequence": "ক+্+ষ",
+          "output": "ক্ষ",
+          "description": "ক + হসন্ত + ষ → ক্ষ",
+          "enabled": true
+        },
+        {
+          "id": "cb-2",
+          "sequence": "জ+্+ঞ",
+          "output": "জ্ঞ",
+          "description": "জ + হসন্ত + ঞ → জ্ঞ",
+          "enabled": true
+        },
+        {
+          "id": "cb-3",
+          "sequence": "ত+্+র",
+          "output": "ত্র",
+          "description": "ত + হসন্ত + র → ত্র",
+          "enabled": true
+        },
+        {
+          "id": "cb-4",
+          "sequence": "শ+্+র",
+          "output": "শ্র",
+          "description": "শ + হসন্ত + র → শ্র",
+          "enabled": true
+        },
+        {
+          "id": "cb-5",
+          "sequence": "অ+া",
+          "output": "আ",
+          "description": "অ + া → আ",
+          "enabled": true
+        },
+        {
+          "id": "cb-6",
+          "sequence": "ে+া",
+          "output": "ো",
+          "description": "ে + া → ো",
+          "enabled": true
+        },
+        {
+          "id": "cb-7",
+          "sequence": "ে+ৌ",
+          "output": "ৌ",
+          "description": "ে + ৗ → ৌ",
+          "enabled": true
+        },
+        {
+          "id": "cb-8",
+          "sequence": ";bd",
+          "output": "বাংলাদেশ",
+          "description": "Quick expansion: ;bd → বাংলাদেশ",
+          "enabled": true
+        },
+        {
+          "id": "cb-9",
+          "sequence": ";sl",
+          "output": "আসসালামু আলাইকুম",
+          "description": "Quick greeting: ;sl → আসসালামু আলাইকুম",
+          "enabled": true
+        },
+        {
+          "id": "cb-10",
+          "sequence": "...",
+          "output": "…",
+          "description": "Three dots → Ellipsis",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "profile-avro",
+      "name": "অভ্র ফোনেটিক (Avro)",
+      "mode": "avro_phonetic",
+      "theme": {
+        "rowHeightDp": 48,
+        "horizontalGapDp": 5,
+        "verticalGapDp": 6,
+        "keyRadiusDp": 10,
+        "fontSizeSp": 17,
+        "fontFamily": "'Noto Sans Bengali', sans-serif",
+        "keyBgColor": "#1e293b",
+        "keyTextColor": "#f8fafc",
+        "specialKeyBgColor": "#064e3b",
+        "specialKeyTextColor": "#a7f3d0",
+        "doubleTapWindowMs": 340,
+        "soundType": "mechanical",
+        "animation": "pop"
+      },
+      "rows": [
+        {
+          "id": "av-row-1",
+          "keys": [
+            {
+              "id": "av-q",
+              "label": "q",
+              "output": "q",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "Q",
+              "shiftOutput": "Q",
+              "doubleTapOutput": "ক্ব"
+            },
+            {
+              "id": "av-w",
+              "label": "w",
+              "output": "w",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "W",
+              "shiftOutput": "W",
+              "doubleTapOutput": "ও"
+            },
+            {
+              "id": "av-e",
+              "label": "e",
+              "output": "e",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "E",
+              "shiftOutput": "E",
+              "longPressOutput": "এ"
+            },
+            {
+              "id": "av-r",
+              "label": "r",
+              "output": "r",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "R",
+              "shiftOutput": "R",
+              "longPressOutput": "র"
+            },
+            {
+              "id": "av-t",
+              "label": "t",
+              "output": "t",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "T",
+              "shiftOutput": "T",
+              "longPressOutput": "ত/ট"
+            },
+            {
+              "id": "av-y",
+              "label": "y",
+              "output": "y",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "Y",
+              "shiftOutput": "Y",
+              "longPressOutput": "য়"
+            },
+            {
+              "id": "av-u",
+              "label": "u",
+              "output": "u",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "U",
+              "shiftOutput": "U",
+              "longPressOutput": "উ/ঊ"
+            },
+            {
+              "id": "av-i",
+              "label": "i",
+              "output": "i",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "I",
+              "shiftOutput": "I",
+              "longPressOutput": "ই/ঈ"
+            },
+            {
+              "id": "av-o",
+              "label": "o",
+              "output": "o",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "O",
+              "shiftOutput": "O",
+              "longPressOutput": "অ/ও"
+            },
+            {
+              "id": "av-p",
+              "label": "p",
+              "output": "p",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "P",
+              "shiftOutput": "P",
+              "longPressOutput": "প"
+            }
+          ]
+        },
+        {
+          "id": "av-row-2",
+          "keys": [
+            {
+              "id": "av-a",
+              "label": "a",
+              "output": "a",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "A",
+              "shiftOutput": "A",
+              "longPressOutput": "আ"
+            },
+            {
+              "id": "av-s",
+              "label": "s",
+              "output": "s",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "S",
+              "shiftOutput": "S",
+              "longPressOutput": "স/শ"
+            },
+            {
+              "id": "av-d",
+              "label": "d",
+              "output": "d",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "D",
+              "shiftOutput": "D",
+              "longPressOutput": "দ/ড"
+            },
+            {
+              "id": "av-f",
+              "label": "f",
+              "output": "f",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "F",
+              "shiftOutput": "F",
+              "longPressOutput": "ফ"
+            },
+            {
+              "id": "av-g",
+              "label": "g",
+              "output": "g",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "G",
+              "shiftOutput": "G",
+              "longPressOutput": "গ"
+            },
+            {
+              "id": "av-h",
+              "label": "h",
+              "output": "h",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "H",
+              "shiftOutput": "H",
+              "longPressOutput": "হ"
+            },
+            {
+              "id": "av-j",
+              "label": "j",
+              "output": "j",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "J",
+              "shiftOutput": "J",
+              "longPressOutput": "জ"
+            },
+            {
+              "id": "av-k",
+              "label": "k",
+              "output": "k",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "K",
+              "shiftOutput": "K",
+              "longPressOutput": "ক"
+            },
+            {
+              "id": "av-l",
+              "label": "l",
+              "output": "l",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "L",
+              "shiftOutput": "L",
+              "longPressOutput": "ল"
+            }
+          ]
+        },
+        {
+          "id": "av-row-3",
+          "keys": [
+            {
+              "id": "av-shift",
+              "label": "⇧",
+              "output": "",
+              "type": "shift",
+              "widthWeight": 1.4,
+              "heightScale": 1
+            },
+            {
+              "id": "av-z",
+              "label": "z",
+              "output": "z",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "Z",
+              "shiftOutput": "Z",
+              "longPressOutput": "য"
+            },
+            {
+              "id": "av-x",
+              "label": "x",
+              "output": "x",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "X",
+              "shiftOutput": "X",
+              "longPressOutput": "ক্স"
+            },
+            {
+              "id": "av-c",
+              "label": "c",
+              "output": "c",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "C",
+              "shiftOutput": "C",
+              "longPressOutput": "চ"
+            },
+            {
+              "id": "av-v",
+              "label": "v",
+              "output": "v",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "V",
+              "shiftOutput": "V",
+              "longPressOutput": "ভ"
+            },
+            {
+              "id": "av-b",
+              "label": "b",
+              "output": "b",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "B",
+              "shiftOutput": "B",
+              "longPressOutput": "ব"
+            },
+            {
+              "id": "av-n",
+              "label": "n",
+              "output": "n",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "N",
+              "shiftOutput": "N",
+              "longPressOutput": "ন/ণ"
+            },
+            {
+              "id": "av-m",
+              "label": "m",
+              "output": "m",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "M",
+              "shiftOutput": "M",
+              "longPressOutput": "ম"
+            },
+            {
+              "id": "av-bk",
+              "label": "⌫",
+              "output": "",
+              "type": "backspace",
+              "widthWeight": 1.4,
+              "heightScale": 1
+            }
+          ]
+        },
+        {
+          "id": "av-row-4",
+          "keys": [
+            {
+              "id": "av-sym",
+              "label": "?১২৩",
+              "output": "",
+              "type": "mode_symbols",
+              "widthWeight": 1.3,
+              "heightScale": 1
+            },
+            {
+              "id": "av-sw",
+              "label": "🌐",
+              "output": "",
+              "type": "switch_keyboard",
+              "widthWeight": 1,
+              "heightScale": 1
+            },
+            {
+              "id": "av-comma",
+              "label": ",",
+              "output": ",",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "^",
+              "shiftOutput": "^",
+              "doubleTapOutput": "।"
+            },
+            {
+              "id": "av-space",
+              "label": "অভ্র ফোনেটিক",
+              "output": " ",
+              "type": "space",
+              "widthWeight": 4,
+              "heightScale": 1
+            },
+            {
+              "id": "av-dot",
+              "label": ".",
+              "output": ".",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": ":",
+              "shiftOutput": ":",
+              "doubleTapOutput": "।"
+            },
+            {
+              "id": "av-enter",
+              "label": "↵",
+              "output": "\n",
+              "type": "enter",
+              "widthWeight": 1.5,
+              "heightScale": 1,
+              "bgColor": "#0f766e",
+              "textColor": "#ffffff"
+            }
+          ]
+        }
+      ],
+      "avroRules": [
+        {
+          "id": "av-1",
+          "pattern": "o",
+          "bangla": "অ / ো",
+          "description": "অ at word start, ও-কার / silent inside",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-2",
+          "pattern": "a",
+          "bangla": "আ / া",
+          "description": "আ at start or া-কার after consonant",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-3",
+          "pattern": "i",
+          "bangla": "ই / ি",
+          "description": "ই or ি-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-4",
+          "pattern": "I",
+          "bangla": "ঈ / ী",
+          "description": "ঈ or ী-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-5",
+          "pattern": "u",
+          "bangla": "উ / ু",
+          "description": "উ or ু-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-6",
+          "pattern": "U",
+          "bangla": "ঊ / ূ",
+          "description": "ঊ or ূ-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-7",
+          "pattern": "rri",
+          "bangla": "ঋ / ৃ",
+          "description": "ঋ or ৃ-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-8",
+          "pattern": "e",
+          "bangla": "এ / ে",
+          "description": "এ or ে-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-9",
+          "pattern": "OI",
+          "bangla": "ঐ / ৈ",
+          "description": "ঐ or ৈ-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-10",
+          "pattern": "O",
+          "bangla": "ও / ো",
+          "description": "ও or ো-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-11",
+          "pattern": "OU",
+          "bangla": "ঔ / ৌ",
+          "description": "ঔ or ৌ-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-12",
+          "pattern": "k",
+          "bangla": "ক",
+          "description": "ক consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-13",
+          "pattern": "kh",
+          "bangla": "খ",
+          "description": "খ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-14",
+          "pattern": "g",
+          "bangla": "গ",
+          "description": "গ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-15",
+          "pattern": "gh",
+          "bangla": "ঘ",
+          "description": "ঘ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-16",
+          "pattern": "Ng",
+          "bangla": "ঙ",
+          "description": "ঙ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-17",
+          "pattern": "c / ch",
+          "bangla": "চ",
+          "description": "চ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-18",
+          "pattern": "chh",
+          "bangla": "ছ",
+          "description": "ছ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-19",
+          "pattern": "j",
+          "bangla": "জ",
+          "description": "জ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-20",
+          "pattern": "jh",
+          "bangla": "ঝ",
+          "description": "ঝ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-21",
+          "pattern": "NG",
+          "bangla": "ঞ",
+          "description": "ঞ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-22",
+          "pattern": "T",
+          "bangla": "ট",
+          "description": "ট retroflex",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-23",
+          "pattern": "Th",
+          "bangla": "ঠ",
+          "description": "ঠ retroflex",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-24",
+          "pattern": "D",
+          "bangla": "ড",
+          "description": "ড retroflex",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-25",
+          "pattern": "Dh",
+          "bangla": "ঢ",
+          "description": "ঢ retroflex",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-26",
+          "pattern": "N",
+          "bangla": "ণ",
+          "description": "ণ retroflex nasal",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-27",
+          "pattern": "t",
+          "bangla": "ত",
+          "description": "ত dental",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-28",
+          "pattern": "th",
+          "bangla": "থ",
+          "description": "থ dental",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-29",
+          "pattern": "d",
+          "bangla": "দ",
+          "description": "দ dental",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-30",
+          "pattern": "dh",
+          "bangla": "ধ",
+          "description": "ধ dental",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-31",
+          "pattern": "n",
+          "bangla": "ন",
+          "description": "ন dental nasal",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-32",
+          "pattern": "p",
+          "bangla": "প",
+          "description": "প labial",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-33",
+          "pattern": "ph / f",
+          "bangla": "ফ",
+          "description": "ফ labial",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-34",
+          "pattern": "b",
+          "bangla": "ব",
+          "description": "ব labial",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-35",
+          "pattern": "bh / v",
+          "bangla": "ভ",
+          "description": "ভ labial",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-36",
+          "pattern": "m",
+          "bangla": "ম",
+          "description": "ম labial nasal",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-37",
+          "pattern": "z",
+          "bangla": "য",
+          "description": "য consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-38",
+          "pattern": "r",
+          "bangla": "র",
+          "description": "র consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-39",
+          "pattern": "l",
+          "bangla": "ল",
+          "description": "ল consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-40",
+          "pattern": "sh / S",
+          "bangla": "শ",
+          "description": "শ palatal sibilant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-41",
+          "pattern": "Sh",
+          "bangla": "ষ",
+          "description": "ষ retroflex sibilant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-42",
+          "pattern": "s",
+          "bangla": "স",
+          "description": "স dental sibilant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-43",
+          "pattern": "h",
+          "bangla": "হ",
+          "description": "হ glottal",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-44",
+          "pattern": "R",
+          "bangla": "ড়",
+          "description": "ড় flapped",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-45",
+          "pattern": "Rh",
+          "bangla": "ঢ়",
+          "description": "ঢ় flapped aspirated",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-46",
+          "pattern": "y",
+          "bangla": "য়",
+          "description": "য় semivowel",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-47",
+          "pattern": "ng",
+          "bangla": "ং",
+          "description": "ং অনুস্বার",
+          "enabled": true,
+          "category": "conjunct"
+        },
+        {
+          "id": "av-48",
+          "pattern": "^",
+          "bangla": "ঁ",
+          "description": "ঁ চন্দ্রবিন্দু",
+          "enabled": true,
+          "category": "conjunct"
+        },
+        {
+          "id": "av-49",
+          "pattern": ":",
+          "bangla": "ঃ",
+          "description": "ঃ বিসর্গ",
+          "enabled": true,
+          "category": "conjunct"
+        },
+        {
+          "id": "av-50",
+          "pattern": "kSh",
+          "bangla": "ক্ষ",
+          "description": "ক্ষ যুক্তাক্ষর",
+          "enabled": true,
+          "category": "conjunct"
+        },
+        {
+          "id": "av-51",
+          "pattern": "w",
+          "bangla": "ও",
+          "description": "Custom shortcut: w → ও",
+          "enabled": true,
+          "category": "custom"
+        },
+        {
+          "id": "av-52",
+          "pattern": "x",
+          "bangla": "ক্স",
+          "description": "Custom shortcut: x → ক্স",
+          "enabled": true,
+          "category": "custom"
+        }
+      ],
+      "combinationRules": [
+        {
+          "id": "cb-1",
+          "sequence": "ক+্+ষ",
+          "output": "ক্ষ",
+          "description": "ক + হসন্ত + ষ → ক্ষ",
+          "enabled": true
+        },
+        {
+          "id": "cb-2",
+          "sequence": "জ+্+ঞ",
+          "output": "জ্ঞ",
+          "description": "জ + হসন্ত + ঞ → জ্ঞ",
+          "enabled": true
+        },
+        {
+          "id": "cb-3",
+          "sequence": "ত+্+র",
+          "output": "ত্র",
+          "description": "ত + হসন্ত + র → ত্র",
+          "enabled": true
+        },
+        {
+          "id": "cb-4",
+          "sequence": "শ+্+র",
+          "output": "শ্র",
+          "description": "শ + হসন্ত + র → শ্র",
+          "enabled": true
+        },
+        {
+          "id": "cb-5",
+          "sequence": "অ+া",
+          "output": "আ",
+          "description": "অ + া → আ",
+          "enabled": true
+        },
+        {
+          "id": "cb-6",
+          "sequence": "ে+া",
+          "output": "ো",
+          "description": "ে + া → ো",
+          "enabled": true
+        },
+        {
+          "id": "cb-7",
+          "sequence": "ে+ৌ",
+          "output": "ৌ",
+          "description": "ে + ৗ → ৌ",
+          "enabled": true
+        },
+        {
+          "id": "cb-8",
+          "sequence": ";bd",
+          "output": "বাংলাদেশ",
+          "description": "Quick expansion: ;bd → বাংলাদেশ",
+          "enabled": true
+        },
+        {
+          "id": "cb-9",
+          "sequence": ";sl",
+          "output": "আসসালামু আলাইকুম",
+          "description": "Quick greeting: ;sl → আসসালামু আলাইকুম",
+          "enabled": true
+        },
+        {
+          "id": "cb-10",
+          "sequence": "...",
+          "output": "…",
+          "description": "Three dots → Ellipsis",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "profile-en",
+      "name": "English QWERTY",
+      "mode": "english_qwerty",
+      "theme": {
+        "rowHeightDp": 48,
+        "horizontalGapDp": 5,
+        "verticalGapDp": 6,
+        "keyRadiusDp": 10,
+        "fontSizeSp": 17,
+        "fontFamily": "'DM Sans', sans-serif",
+        "keyBgColor": "#1e293b",
+        "keyTextColor": "#f8fafc",
+        "specialKeyBgColor": "#0f172a",
+        "specialKeyTextColor": "#94a3b8",
+        "doubleTapWindowMs": 340,
+        "soundType": "mechanical",
+        "animation": "pop"
+      },
+      "rows": [
+        {
+          "id": "en-row-1",
+          "keys": [
+            {
+              "id": "en-q",
+              "label": "q",
+              "output": "q",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "Q",
+              "shiftOutput": "Q"
+            },
+            {
+              "id": "en-w",
+              "label": "w",
+              "output": "w",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "W",
+              "shiftOutput": "W"
+            },
+            {
+              "id": "en-e",
+              "label": "e",
+              "output": "e",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "E",
+              "shiftOutput": "E",
+              "doubleTapOutput": "é"
+            },
+            {
+              "id": "en-r",
+              "label": "r",
+              "output": "r",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "R",
+              "shiftOutput": "R"
+            },
+            {
+              "id": "en-t",
+              "label": "t",
+              "output": "t",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "T",
+              "shiftOutput": "T"
+            },
+            {
+              "id": "en-y",
+              "label": "y",
+              "output": "y",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "Y",
+              "shiftOutput": "Y"
+            },
+            {
+              "id": "en-u",
+              "label": "u",
+              "output": "u",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "U",
+              "shiftOutput": "U"
+            },
+            {
+              "id": "en-i",
+              "label": "i",
+              "output": "i",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "I",
+              "shiftOutput": "I"
+            },
+            {
+              "id": "en-o",
+              "label": "o",
+              "output": "o",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "O",
+              "shiftOutput": "O"
+            },
+            {
+              "id": "en-p",
+              "label": "p",
+              "output": "p",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "P",
+              "shiftOutput": "P"
+            }
+          ]
+        },
+        {
+          "id": "en-row-2",
+          "keys": [
+            {
+              "id": "en-a",
+              "label": "a",
+              "output": "a",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "A",
+              "shiftOutput": "A"
+            },
+            {
+              "id": "en-s",
+              "label": "s",
+              "output": "s",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "S",
+              "shiftOutput": "S"
+            },
+            {
+              "id": "en-d",
+              "label": "d",
+              "output": "d",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "D",
+              "shiftOutput": "D"
+            },
+            {
+              "id": "en-f",
+              "label": "f",
+              "output": "f",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "F",
+              "shiftOutput": "F"
+            },
+            {
+              "id": "en-g",
+              "label": "g",
+              "output": "g",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "G",
+              "shiftOutput": "G"
+            },
+            {
+              "id": "en-h",
+              "label": "h",
+              "output": "h",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "H",
+              "shiftOutput": "H"
+            },
+            {
+              "id": "en-j",
+              "label": "j",
+              "output": "j",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "J",
+              "shiftOutput": "J"
+            },
+            {
+              "id": "en-k",
+              "label": "k",
+              "output": "k",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "K",
+              "shiftOutput": "K"
+            },
+            {
+              "id": "en-l",
+              "label": "l",
+              "output": "l",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "L",
+              "shiftOutput": "L"
+            }
+          ]
+        },
+        {
+          "id": "en-row-3",
+          "keys": [
+            {
+              "id": "en-shift",
+              "label": "⇧",
+              "output": "",
+              "type": "shift",
+              "widthWeight": 1.4,
+              "heightScale": 1
+            },
+            {
+              "id": "en-z",
+              "label": "z",
+              "output": "z",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "Z",
+              "shiftOutput": "Z"
+            },
+            {
+              "id": "en-x",
+              "label": "x",
+              "output": "x",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "X",
+              "shiftOutput": "X"
+            },
+            {
+              "id": "en-c",
+              "label": "c",
+              "output": "c",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "C",
+              "shiftOutput": "C"
+            },
+            {
+              "id": "en-v",
+              "label": "v",
+              "output": "v",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "V",
+              "shiftOutput": "V"
+            },
+            {
+              "id": "en-b",
+              "label": "b",
+              "output": "b",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "B",
+              "shiftOutput": "B"
+            },
+            {
+              "id": "en-n",
+              "label": "n",
+              "output": "n",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "N",
+              "shiftOutput": "N"
+            },
+            {
+              "id": "en-m",
+              "label": "m",
+              "output": "m",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "M",
+              "shiftOutput": "M"
+            },
+            {
+              "id": "en-bk",
+              "label": "⌫",
+              "output": "",
+              "type": "backspace",
+              "widthWeight": 1.4,
+              "heightScale": 1
+            }
+          ]
+        },
+        {
+          "id": "en-row-4",
+          "keys": [
+            {
+              "id": "en-sym",
+              "label": "?123",
+              "output": "",
+              "type": "mode_symbols",
+              "widthWeight": 1.3,
+              "heightScale": 1
+            },
+            {
+              "id": "en-sw",
+              "label": "🌐",
+              "output": "",
+              "type": "switch_keyboard",
+              "widthWeight": 1,
+              "heightScale": 1
+            },
+            {
+              "id": "en-comma",
+              "label": ",",
+              "output": ",",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": "<",
+              "shiftOutput": "<"
+            },
+            {
+              "id": "en-space",
+              "label": "English (US)",
+              "output": " ",
+              "type": "space",
+              "widthWeight": 4,
+              "heightScale": 1
+            },
+            {
+              "id": "en-dot",
+              "label": ".",
+              "output": ".",
+              "type": "char",
+              "widthWeight": 1,
+              "heightScale": 1,
+              "shiftLabel": ">",
+              "shiftOutput": ">",
+              "doubleTapOutput": ". "
+            },
+            {
+              "id": "en-enter",
+              "label": "↵",
+              "output": "\n",
+              "type": "enter",
+              "widthWeight": 1.5,
+              "heightScale": 1,
+              "bgColor": "#2563eb",
+              "textColor": "#ffffff"
+            }
+          ]
+        }
+      ],
+      "avroRules": [
+        {
+          "id": "av-1",
+          "pattern": "o",
+          "bangla": "অ / ো",
+          "description": "অ at word start, ও-কার / silent inside",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-2",
+          "pattern": "a",
+          "bangla": "আ / া",
+          "description": "আ at start or া-কার after consonant",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-3",
+          "pattern": "i",
+          "bangla": "ই / ি",
+          "description": "ই or ি-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-4",
+          "pattern": "I",
+          "bangla": "ঈ / ী",
+          "description": "ঈ or ী-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-5",
+          "pattern": "u",
+          "bangla": "উ / ু",
+          "description": "উ or ু-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-6",
+          "pattern": "U",
+          "bangla": "ঊ / ূ",
+          "description": "ঊ or ূ-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-7",
+          "pattern": "rri",
+          "bangla": "ঋ / ৃ",
+          "description": "ঋ or ৃ-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-8",
+          "pattern": "e",
+          "bangla": "এ / ে",
+          "description": "এ or ে-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-9",
+          "pattern": "OI",
+          "bangla": "ঐ / ৈ",
+          "description": "ঐ or ৈ-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-10",
+          "pattern": "O",
+          "bangla": "ও / ো",
+          "description": "ও or ো-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-11",
+          "pattern": "OU",
+          "bangla": "ঔ / ৌ",
+          "description": "ঔ or ৌ-কার",
+          "enabled": true,
+          "category": "vowel"
+        },
+        {
+          "id": "av-12",
+          "pattern": "k",
+          "bangla": "ক",
+          "description": "ক consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-13",
+          "pattern": "kh",
+          "bangla": "খ",
+          "description": "খ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-14",
+          "pattern": "g",
+          "bangla": "গ",
+          "description": "গ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-15",
+          "pattern": "gh",
+          "bangla": "ঘ",
+          "description": "ঘ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-16",
+          "pattern": "Ng",
+          "bangla": "ঙ",
+          "description": "ঙ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-17",
+          "pattern": "c / ch",
+          "bangla": "চ",
+          "description": "চ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-18",
+          "pattern": "chh",
+          "bangla": "ছ",
+          "description": "ছ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-19",
+          "pattern": "j",
+          "bangla": "জ",
+          "description": "জ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-20",
+          "pattern": "jh",
+          "bangla": "ঝ",
+          "description": "ঝ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-21",
+          "pattern": "NG",
+          "bangla": "ঞ",
+          "description": "ঞ consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-22",
+          "pattern": "T",
+          "bangla": "ট",
+          "description": "ট retroflex",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-23",
+          "pattern": "Th",
+          "bangla": "ঠ",
+          "description": "ঠ retroflex",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-24",
+          "pattern": "D",
+          "bangla": "ড",
+          "description": "ড retroflex",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-25",
+          "pattern": "Dh",
+          "bangla": "ঢ",
+          "description": "ঢ retroflex",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-26",
+          "pattern": "N",
+          "bangla": "ণ",
+          "description": "ণ retroflex nasal",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-27",
+          "pattern": "t",
+          "bangla": "ত",
+          "description": "ত dental",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-28",
+          "pattern": "th",
+          "bangla": "থ",
+          "description": "থ dental",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-29",
+          "pattern": "d",
+          "bangla": "দ",
+          "description": "দ dental",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-30",
+          "pattern": "dh",
+          "bangla": "ধ",
+          "description": "ধ dental",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-31",
+          "pattern": "n",
+          "bangla": "ন",
+          "description": "ন dental nasal",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-32",
+          "pattern": "p",
+          "bangla": "প",
+          "description": "প labial",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-33",
+          "pattern": "ph / f",
+          "bangla": "ফ",
+          "description": "ফ labial",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-34",
+          "pattern": "b",
+          "bangla": "ব",
+          "description": "ব labial",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-35",
+          "pattern": "bh / v",
+          "bangla": "ভ",
+          "description": "ভ labial",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-36",
+          "pattern": "m",
+          "bangla": "ম",
+          "description": "ম labial nasal",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-37",
+          "pattern": "z",
+          "bangla": "য",
+          "description": "য consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-38",
+          "pattern": "r",
+          "bangla": "র",
+          "description": "র consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-39",
+          "pattern": "l",
+          "bangla": "ল",
+          "description": "ল consonant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-40",
+          "pattern": "sh / S",
+          "bangla": "শ",
+          "description": "শ palatal sibilant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-41",
+          "pattern": "Sh",
+          "bangla": "ষ",
+          "description": "ষ retroflex sibilant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-42",
+          "pattern": "s",
+          "bangla": "স",
+          "description": "স dental sibilant",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-43",
+          "pattern": "h",
+          "bangla": "হ",
+          "description": "হ glottal",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-44",
+          "pattern": "R",
+          "bangla": "ড়",
+          "description": "ড় flapped",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-45",
+          "pattern": "Rh",
+          "bangla": "ঢ়",
+          "description": "ঢ় flapped aspirated",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-46",
+          "pattern": "y",
+          "bangla": "য়",
+          "description": "য় semivowel",
+          "enabled": true,
+          "category": "consonant"
+        },
+        {
+          "id": "av-47",
+          "pattern": "ng",
+          "bangla": "ং",
+          "description": "ং অনুস্বার",
+          "enabled": true,
+          "category": "conjunct"
+        },
+        {
+          "id": "av-48",
+          "pattern": "^",
+          "bangla": "ঁ",
+          "description": "ঁ চন্দ্রবিন্দু",
+          "enabled": true,
+          "category": "conjunct"
+        },
+        {
+          "id": "av-49",
+          "pattern": ":",
+          "bangla": "ঃ",
+          "description": "ঃ বিসর্গ",
+          "enabled": true,
+          "category": "conjunct"
+        },
+        {
+          "id": "av-50",
+          "pattern": "kSh",
+          "bangla": "ক্ষ",
+          "description": "ক্ষ যুক্তাক্ষর",
+          "enabled": true,
+          "category": "conjunct"
+        },
+        {
+          "id": "av-51",
+          "pattern": "w",
+          "bangla": "ও",
+          "description": "Custom shortcut: w → ও",
+          "enabled": true,
+          "category": "custom"
+        },
+        {
+          "id": "av-52",
+          "pattern": "x",
+          "bangla": "ক্স",
+          "description": "Custom shortcut: x → ক্স",
+          "enabled": true,
+          "category": "custom"
+        }
+      ],
+      "combinationRules": [
+        {
+          "id": "cb-1",
+          "sequence": "ক+্+ষ",
+          "output": "ক্ষ",
+          "description": "ক + হসন্ত + ষ → ক্ষ",
+          "enabled": true
+        },
+        {
+          "id": "cb-2",
+          "sequence": "জ+্+ঞ",
+          "output": "জ্ঞ",
+          "description": "জ + হসন্ত + ঞ → জ্ঞ",
+          "enabled": true
+        },
+        {
+          "id": "cb-3",
+          "sequence": "ত+্+র",
+          "output": "ত্র",
+          "description": "ত + হসন্ত + র → ত্র",
+          "enabled": true
+        },
+        {
+          "id": "cb-4",
+          "sequence": "শ+্+র",
+          "output": "শ্র",
+          "description": "শ + হসন্ত + র → শ্র",
+          "enabled": true
+        },
+        {
+          "id": "cb-5",
+          "sequence": "অ+া",
+          "output": "আ",
+          "description": "অ + া → আ",
+          "enabled": true
+        },
+        {
+          "id": "cb-6",
+          "sequence": "ে+া",
+          "output": "ো",
+          "description": "ে + া → ো",
+          "enabled": true
+        },
+        {
+          "id": "cb-7",
+          "sequence": "ে+ৌ",
+          "output": "ৌ",
+          "description": "ে + ৗ → ৌ",
+          "enabled": true
+        },
+        {
+          "id": "cb-8",
+          "sequence": ";bd",
+          "output": "বাংলাদেশ",
+          "description": "Quick expansion: ;bd → বাংলাদেশ",
+          "enabled": true
+        },
+        {
+          "id": "cb-9",
+          "sequence": ";sl",
+          "output": "আসসালামু আলাইকুম",
+          "description": "Quick greeting: ;sl → আসসালামু আলাইকুম",
+          "enabled": true
+        },
+        {
+          "id": "cb-10",
+          "sequence": "...",
+          "output": "…",
+          "description": "Three dots → Ellipsis",
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}
